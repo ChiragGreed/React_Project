@@ -1,0 +1,74 @@
+.Dock{
+    position: fixed;
+    bottom:0%;
+    left:50%;
+    transform: translateX(-50%);
+    display: flex;
+    padding-inline:1rem;
+    padding-block:0.5rem;
+    border-radius: 0.5rem;
+    background-color: rgba(32, 32, 32, 0.867);
+ 
+    
+    img{
+        height:2.3rem;
+        margin-inline: 0.5rem;
+        padding:0.3rem;
+        transition: all 0.15s linear;
+    }
+
+    img:hover{
+        transform: scale(1.8) translateY(-0.6rem);
+        margin-inline: 0.9rem;
+    }
+
+    img:hover+img{
+        transform: scale(1.2) translateY(-0.2rem);
+    }
+
+    img:has(+img:hover){
+        transform: scale(1.2) translateY(-0.2rem);
+    }
+}
+
+.calender_icon{
+    background:linear-gradient(#faaa49,#ffa538,#c7822e);
+    border-radius: 0.4rem;
+}
+
+.github_icon{
+    background:linear-gradient(#b13dff,#9906fb,#6805ab);
+    border-radius: 0.4rem;
+}
+
+.spotify_icon{
+    background:linear-gradient(#16d76a,#16d76a,#0f9348);
+    border-radius: 0.4rem;
+}
+
+.link_icon{
+    background: linear-gradient(#f7a139,#fb8c06,#bb6905);
+    border-radius: 0.4rem;
+}
+
+
+.mail_icon{
+    background: linear-gradient(#5ba8f5,#1B87F4,#1565b6);
+    border-radius: 0.4rem;  
+}
+
+.note_icon{
+    background: linear-gradient(#eef14c,#ecf01f,#bbbd19);
+    border-radius: 0.4rem;
+}  
+
+.pdf_icon{
+    background: linear-gradient(#f05143,#f0301f,#ba2619);
+    border-radius: 0.4rem;
+}
+
+.cli_icon{
+    background: linear-gradient(#353535,#1d1d1d,#0c0c0c);
+    border-radius: 0.4rem;
+}
+
