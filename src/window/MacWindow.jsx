@@ -3,7 +3,7 @@ import "./window.scss";
 
 const MacWindow = ({ children }) => {
   return (
-    <Rnd className="Rnd" default={{ x: 0, y:0, width:320, height:320}}>
+    <Rnd className="Rnd" default={{ x: 0, y:0, width:355, height:320}}>
 
       <div className="window">
 
